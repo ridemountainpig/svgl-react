@@ -475,7 +475,8 @@ export { default as Neon } from "./components/Neon";
 export { default as Neovim } from "./components/Neovim";
 export { default as NestJS } from "./components/NestJS";
 export { default as Netflix } from "./components/Netflix";
-export { default as Netlify } from "./components/Netlify";
+export { default as NetlifyDark } from "./components/NetlifyDark";
+export { default as NetlifyLight } from "./components/NetlifyLight";
 export { default as Nextjs } from "./components/Nextjs";
 export { default as Nginx } from "./components/Nginx";
 export { default as NgrokDark } from "./components/NgrokDark";
@@ -1330,7 +1331,8 @@ export type SvglComponentName =
   | "Neovim"
   | "NestJS"
   | "Netflix"
-  | "Netlify"
+  | "NetlifyDark"
+  | "NetlifyLight"
   | "Nextjs"
   | "Nginx"
   | "NgrokDark"
