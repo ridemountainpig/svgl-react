@@ -23,6 +23,8 @@ export { default as Aliexpress } from "./components/Aliexpress";
 export { default as AmazonQ } from "./components/AmazonQ";
 export { default as AmazonWebServicesDark } from "./components/AmazonWebServicesDark";
 export { default as AmazonWebServicesLight } from "./components/AmazonWebServicesLight";
+export { default as AmuxAIDark } from "./components/AmuxAIDark";
+export { default as AmuxAILight } from "./components/AmuxAILight";
 export { default as Android } from "./components/Android";
 export { default as Angular } from "./components/Angular";
 export { default as Animate } from "./components/Animate";
@@ -879,6 +881,8 @@ export type SvglComponentName =
   | "AmazonQ"
   | "AmazonWebServicesDark"
   | "AmazonWebServicesLight"
+  | "AmuxAIDark"
+  | "AmuxAILight"
   | "Android"
   | "Angular"
   | "Animate"
